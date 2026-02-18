@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#000000" />
+  <link rel="manifest" href="manifest.json" />
+  <link rel="stylesheet" href="styles.css" />
+  <title>VIDA OS 4.0 – Modo Soldado</title>
+</head>
+<body>
+  <div id="bootScreen" class="boot-screen">
+    <h1>VIDA OS 4.0</h1>
+    <p>MODO SOLDADO // TERMINAL DISCIPLINAR</p>
+    <button id="startBtn" class="btn primary">PRESSIONE START</button>
+  </div>
+
+  <main id="app" class="hidden">
+    <header class="topbar">
+      <div>
+        <h1>VIDA OS 4.0 – MODO SOLDADO</h1>
+        <p id="statusLine">INTEGRIDADE OPERACIONAL</p>
+      </div>
+      <div class="hud">
+        <span id="rankDisplay"></span>
+        <span id="levelDisplay"></span>
+        <span id="xpDisplay"></span>
+        <span id="integrityDisplay"></span>
+        <span id="streakDisplay"></span>
+      </div>
+    </header>
+
+    <nav class="tabs" id="tabs"></nav>
+
+    <section id="alertScreen" class="alert-screen hidden">
+      <h2>HORÁRIO LIMITE DE SONO VIOLADO</h2>
+      <p>RETORNE AO MODO DORMIR IMEDIATAMENTE.</p>
+      <button id="ignoreSleepBtn" class="btn danger">IGNORAR (PENALIDADE)</button>
+    </section>
+
+    <section id="campaignLost" class="alert-screen hidden">
+      <h2>CAMPANHA PERDIDA</h2>
+      <p>SEM DESCULPAS. REINÍCIO TÁTICO OBRIGATÓRIO.</p>
+    </section>
+
+    <section id="content"></section>
+  </main>
+
+  <audio id="beep"></audio>
+  <script src="app.js"></script>
+</body>
+</html>
